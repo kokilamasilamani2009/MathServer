@@ -32,6 +32,7 @@ Create a HTML file to implement form based input and output.
 Publish the website in the given URL.
 
 ## PROGRAM :
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -92,7 +93,7 @@ h1 {
 </div>
 </body>
 </html>
-
+```
 ## SERVER SIDE PROCESSING:
 <img width="1088" height="288" alt="WhatsApp Image 2026-12-01 at 1 56 01 PM" src="https://github.com/user-attachments/assets/c98094d6-a072-421f-9af7-fcefa744b63c" />
 
